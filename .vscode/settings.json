@@ -1,0 +1,9 @@
+{
+    "chat.tools.terminal.autoApprove": {
+        "d:/HocTap/LuanVan/python_face_api/venv/Scripts/python.exe": true,
+        "/^powershell -Command \"Get-ChildItem -Name -File\"$/": {
+            "approve": true,
+            "matchCommandLine": true
+        }
+    }
+}
